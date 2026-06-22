@@ -1,0 +1,17 @@
+# Spring Boot
+backend/target/
+*.log
+
+# Angular
+frontend/swr-ui/node_modules/
+frontend/swr-ui/dist/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
