@@ -2,20 +2,10 @@
 
   <h1>STUDENT WEEKLY REPORT</h1>
 
-  <button class="login-btn student">
-    Student Login
-  </button>
-
-  <button class="login-btn teacher">
-    Teacher Login
-  </button>
-
-  <button class="login-btn parent">
-    Parent Login
-  </button>
-
-  <button class="login-btn admin">
-    Admin Login
-  </button>
+  @for (role of roles; track role.label) {
+    <button class="login-btn" [style.background]="role.color">
+      {{ role.label }}
+    </button>
+  }
 
 </div>
