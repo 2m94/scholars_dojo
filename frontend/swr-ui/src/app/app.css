@@ -45,18 +45,3 @@ h1{
     cursor:pointer;
 }
 
-.student{
-    background:#00bfff;
-}
-
-.teacher{
-    background:#ff00ff;
-}
-
-.parent{
-    background:#8a2be2;
-}
-
-.admin{
-    background:#ff4500;
-}
