@@ -15,3 +15,12 @@ frontend/swr-ui/dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/application-local.properties
+**/application-prod.properties
